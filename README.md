@@ -1,0 +1,2 @@
+# PLAN
+GitHub of lixuanhua
